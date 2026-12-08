@@ -15,7 +15,7 @@ describe 'Error handling' do
 
       post '/api/v1/locations', params: { location: params }.to_json, headers: default_headers
 
-      expect(response).to have_http_status(:unprocessable_entity)
+      expect(response).to have_http_status(:unprocessable_content)
       expect(json_response['errors'].pluck('source')).to contain_exactly(
         { 'parameter' => 'latitude', 'pointer' => 'data/attributes/latitude' },
         { 'parameter' => 'longitude', 'pointer' => 'data/attributes/longitude' }

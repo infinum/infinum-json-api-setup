@@ -1,7 +1,7 @@
 describe InfinumJsonApiSetup::Rspec::Helpers::ResponseHelper do
   include described_class
 
-  let(:response) { instance_double('Response', body: JSON.dump(payload)) } # rubocop:disable RSpec/RSpec/VerifiedDoubleReference
+  let(:response) { instance_double('Response', body: JSON.dump(payload)) } # rubocop:disable RSpec/VerifiedDoubleReference
 
   describe '#json_response' do
     let(:payload) do
